@@ -1,4 +1,3 @@
-print("removed update")
 local ijLjLOOO=(getfenv and getfenv(1)) or _ENV or _G
 local LO1IjlOOo11I,jIiO1j=string.byte,string.char
 local function IIojliOO(jolol1l01LOIIj,IlLLji)
